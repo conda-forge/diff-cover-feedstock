@@ -1,5 +1,5 @@
 {% set name = "diff-cover" %}
-{% set version = "12.1.0" %}
+{% set version = "12.1.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/diff_cover-{{ version }}.tar.gz
-  sha256: 66dc744196ee2ee1128a6094da27b57d5cdb5ed0780642345195f171063a6085
+  sha256: a8488286c84a38f1bf7b3d9755475bb0e012faa883c190aeeb2cbc995c8f94c4
 
 build:
   noarch: python
